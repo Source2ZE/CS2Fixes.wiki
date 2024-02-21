@@ -52,7 +52,6 @@
   * Vote extends
 * Top defenders
 * Custom map configs
-* Navmesh lookup lag fix
 * Dummy bot spawning without navmesh
 * ZombieReborn
   * Full implementation of the Zombie Escape gamemode
