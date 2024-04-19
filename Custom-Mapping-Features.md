@@ -4,14 +4,39 @@ With our remake of Zombie:Reloaded into CS2 as Zombie:Reborn, and also supported
 **All CS2 Zombie Escape maps with a nuke ending must implement this to ensure gamemode compatibility.**
 
 To toggle zombie respawning, create an additional output on whatever entity triggers the nuke targeting `zr_toggle_respawn`, using whatever delay is necessary, with one of the following inputs:
-- `Trigger` - A simple toggle: Disables respawns if enabled, enables respawns if disabled
 - `Disable` - Disables respawns if enabled, does nothing if already disabled
 - `Enable` - Enables respawns if disabled, does nothing if already enabled
+- `Trigger` - A simple toggle: Disables respawns if enabled, enables respawns if disabled
 
-Here is an example of using `Trigger` to immediately toggle zombie respawning in Hammer:
+Here is an example of using `Disable` to immediately disable zombie respawning in Hammer:
 
-![image](https://user-images.githubusercontent.com/47224085/231277918-4bdc8c52-30eb-4231-9746-8c8a61608469.png)
+![cs2_2024-04-19_05-20-19](https://github.com/Source2ZE/CS2Fixes/assets/6075172/cbf0d584-f4ed-4458-8d88-bd31842dc9ed)
 
 _It will appear as an invalid output, but it will work on a live server_
 
 ***
+
+## KeyValues input
+The `KeyValues` input is intended as a replacement for Source 1's `AddOutput` keyvalue manipulation, which no longer works in Source 2.
+
+Usage example: `OnWhatever` > `MyEntity` > `KeyValues` > `origin 5294 -1743 389`
+
+| Name             | Applies To         | Description |
+| ---------------- | ------------------ | ----------- |
+| `targetname`     | All Entities       | Set the entities targetname
+| `origin`         | All Entities       | 
+| `angles`         | All Entities       | 
+| `max_health`     | All Entities       | 
+| `health`         | All Entities       | 
+| `movetype`       | All Entities       | 
+| `basevelocity`   | All Entities       | Base velocity of an entity
+| `absvelocity`    | All Entities       | Absolute velocity of an entity
+| `target`         | All Entities       | 
+| `gravity`        | All Entities       | Scale entity gravity
+| `timescale`      | All Entities       | Changes simulation timescale of some entities like `func_movelinear`
+| `friction`       | All Entities       | Scale entity friction
+| `speed`          | Players            | Scales player movement timescale using the same method as `player_speedmod`, but clients will not predict
+| `runspeed`       | Players            | Scales player running speed on the ground, clients will predict but if set <1 it will slowly revert back to 1
+| `filtername`     | `filter_` Entities | 
+| `EntityTemplate` | `env_entity_maker` | 
+| `force`          | `phys_thruster`    | 
