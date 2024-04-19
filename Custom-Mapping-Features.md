@@ -1,6 +1,7 @@
 This is a list of custom mapping features available on servers running CS2Fixes. It is currently reasonable to expect that all CS2 Zombie Escape servers have support for these standards.
 
 ***
+
 ## Toggling Respawn (ZE Exclusive)
 With our remake of Zombie:Reloaded into CS2 as Zombie:Reborn, and also supported by other CS2 ZE implementations, a new feature has been added that mappers need to use to disable (or re-enable) zombie respawns, typically after a "nuke" at the end of the map. This replaces the old `trigger_hurt` based automatic "repeat kill detectors", which were often vulnerable to false positives.
 
@@ -46,6 +47,7 @@ Usage example:\
 | `force`          | `phys_thruster`    | Force of a thruster
 
 Need another keyvalue from CS:GO? [Request it](https://github.com/Source2ZE/CS2Fixes/issues/new)! Each keyvalue needs manual (but usually simple) implementation, so we are only supporting things as needed.
+
 ***
 
 ## IgniteLifetime Input
@@ -62,3 +64,5 @@ Usage example, igniting a player for 10 seconds:\
 In default CS2, the "Strip First" spawn flag on the `game_player_equip` entity does not actually strip weapons from players like it did on CS:GO. This behaviour is fixed with CS2Fixes.
 
 Make sure to include ***all*** weapons a player should have when enabling this flag (e.g. knife, kevlar for humans).
+
+***
