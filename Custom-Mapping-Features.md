@@ -45,6 +45,7 @@ Usage example:\
 | `EntityTemplate` | `env_entity_maker` | Template of an entity maker, "Point_template To Spawn" in Hammer
 | `force`          | `phys_thruster`    | Force of a thruster
 
+Need another keyvalue from CS:GO? [Request it](https://github.com/Source2ZE/CS2Fixes/issues/new)! Each keyvalue needs manual (but usually simple) implementation, so we are only supporting things as needed.
 ***
 
 ## IgniteLifetime Input
