@@ -51,7 +51,7 @@ Need another keyvalue from CS:GO? [Request it](https://github.com/Source2ZE/CS2F
 ## IgniteLifetime Input
 A direct replacement for Source 1's `IgniteLifetime` input, parameter should be seconds of burn duration. Handles the fire particle, burn damage and burn slow. Only works on players.
 
-Default config is that players are slowed to 0.6x speed while taking 1 HP damage every 0.3 seconds. But servers can change this.
+Default config is that players are slowed to 0.6x speed while taking 1 HP damage every 0.3 seconds. But servers can change these values.
 
 Usage example, igniting a player for 10 seconds:\
 `OnWhatever` > `!activator` > `IgniteLifetime` > `10`
