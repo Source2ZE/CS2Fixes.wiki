@@ -19,7 +19,7 @@ _It will appear as an invalid output, but it will work on a live server_
 
 ***
 
-## KeyValues input
+## KeyValues Input
 The `KeyValues` input is intended as a replacement for Source 1's `AddOutput` keyvalue manipulation, which no longer works in Source 2.
 
 Usage example:\
@@ -47,10 +47,14 @@ Usage example:\
 
 ***
 
-## IgniteLifetime input
+## IgniteLifetime Input
 A direct replacement for Source 1's `IgniteLifetime`, parameter should be seconds of burn duration. Handles the fire particle, burn damage and burn slow. Only works on players.
 
 Default config is that players are slowed to 0.6x speed while taking 1 HP damage every 0.3 seconds. But servers can change this.
 
 Usage example, igniting a player for 10 seconds:\
 `OnWhatever` > `!activator` > `IgniteLifetime` > `10`
+
+***
+
+## game_player_equip Fixes
