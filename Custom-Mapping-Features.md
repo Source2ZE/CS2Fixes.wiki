@@ -23,20 +23,20 @@ Usage example: `OnWhatever` > `MyEntity` > `KeyValues` > `origin 5294 -1743 389`
 
 | Name             | Applies To         | Description |
 | ---------------- | ------------------ | ----------- |
-| `targetname`     | All Entities       | Set the entities targetname
-| `origin`         | All Entities       | 
-| `angles`         | All Entities       | 
-| `max_health`     | All Entities       | 
-| `health`         | All Entities       | 
-| `movetype`       | All Entities       | 
+| `targetname`     | All Entities       | Name of an entity
+| `origin`         | All Entities       | Origin coordinates of an entity
+| `angles`         | All Entities       | Angle coordinates of an entity
+| `max_health`     | All Entities       | Max health of an entity
+| `health`         | All Entities       | Health of an entity
+| `movetype`       | All Entities       | Move type of an entity
 | `basevelocity`   | All Entities       | Base velocity of an entity
 | `absvelocity`    | All Entities       | Absolute velocity of an entity
-| `target`         | All Entities       | 
+| `target`         | All Entities       | Target of an entity
 | `gravity`        | All Entities       | Scale entity gravity
 | `timescale`      | All Entities       | Changes simulation timescale of some entities like `func_movelinear`
 | `friction`       | All Entities       | Scale entity friction
 | `speed`          | Players            | Scales player movement timescale using the same method as `player_speedmod`, but clients will not predict
 | `runspeed`       | Players            | Scales player running speed on the ground, clients will predict but if set <1 it will slowly revert back to 1
-| `filtername`     | `filter_` Entities | 
-| `EntityTemplate` | `env_entity_maker` | 
-| `force`          | `phys_thruster`    | 
+| `filtername`     | `filter_` Entities | Filter name of a filter entity
+| `EntityTemplate` | `env_entity_maker` | Template of an entity maker, "Point_template To Spawn" in Hammer
+| `force`          | `phys_thruster`    | Force of a thruster
