@@ -60,10 +60,18 @@ Usage example, igniting a player for 10 seconds:\
 
 ***
 
-## game_player_equip Strip Fix
-In default CS2, the "Strip First" spawn flag on the `game_player_equip` entity does not actually strip weapons from players like it did on CS:GO. This behaviour is fixed with CS2Fixes.
+## game_player_equip Entity Fixes
+
+### Strip Fix
+In default CS2, using the `Use Only` & `Strip First` spawn flags together won't strip weapons from players like it did on CS:GO. This behaviour is fixed with CS2Fixes.
 
 Make sure to include ***all*** weapons a player should have when enabling this flag (e.g. knife, kevlar for humans).
+
+### TriggerForActivatedPlayer parameter fix
+The `TriggerForActivatedPlayer` input is supposed to support passing a weapon classname as the parameter, which will override the weapons already defined in the entity. This behaviour is fixed with CS2Fixes.
+
+Usage example:\
+`OnWhatever` > `MyPlayerEquip` > `TriggerForActivatedPlayer` > `weapon_ak47`
 
 ***
 
