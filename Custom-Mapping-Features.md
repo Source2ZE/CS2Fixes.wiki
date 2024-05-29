@@ -73,7 +73,7 @@ Usage example, adding 100 score to a player:\
 ### Strip Fix
 In default CS2, using the `Use Only` & `Strip First` spawn flags together won't strip weapons from players like it did on CS:GO. This behaviour is fixed with CS2Fixes.
 
-Make sure to include ***all*** weapons a player should have when enabling this flag (e.g. knife, kevlar for humans).
+Make sure to include ***all*** weapons a player should have when enabling the strip flag (e.g. knife, kevlar for humans).
 
 ### TriggerForActivatedPlayer parameter fix
 The `TriggerForActivatedPlayer` input is supposed to support passing a weapon classname as the parameter, which will override the weapons already defined in the entity. This behaviour is fixed with CS2Fixes.
