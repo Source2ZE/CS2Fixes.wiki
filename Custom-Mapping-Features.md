@@ -20,11 +20,11 @@ _It will appear as an invalid output, but it will work on a live server_
 
 ***
 
-## KeyValues Input
-The `KeyValues` input is intended as a replacement for Source 1's `AddOutput` keyvalue manipulation, which no longer works in Source 2.
+## KeyValue Input
+The `KeyValue` input is intended as a replacement for Source 1's `AddOutput` keyvalue manipulation, which no longer works in Source 2.
 
 Usage example:\
-`OnWhatever` > `MyEntity` > `KeyValues` > `origin 5294 -1743 389`
+`OnWhatever` > `MyEntity` > `KeyValue` > `origin 5294 -1743 389`
 
 | Name             | Applies To         | Description |
 | ---------------- | ------------------ | ----------- |
