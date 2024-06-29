@@ -68,6 +68,14 @@ Usage example, adding 100 score to a player:\
 
 ***
 
+## SetMessage Input
+The `SetMessage` input is intended as a replacement for `AddOutput message` on an `env_hudhint`, it updates the message a hudhint displays when the `ShowHudHint` input is used.
+
+Usage example, setting a hudhint message to "My updated message":\
+`OnWhatever` > `MyHudHint` > `SetMessage` > `My updated message`
+
+***
+
 ## game_player_equip Entity Fixes
 
 ### Strip Fix
