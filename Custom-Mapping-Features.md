@@ -92,41 +92,50 @@ Usage example:\
 ***
 
 ## game_ui Entity Implementation
-create ``logic_case`` entity, then add kv 
-- key ``vscripts`` | value ``game_ui``
+The `game_ui` entity does not exist in Source 2, to accommodate its complexity, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_case` as a proxy. To start, simply put `game_ui` in the `Entity Scripts`/`vscripts` keyvalue.
 
-### outputs
+### Inputs
+Use the `Activate` input to enable the game_ui for the activator player, and similarly `Deactivate` to disable.
 
-activator = player  
-caller    = logic_case
-``PlayerOn``/``PlayerOff`` only be fired ``OnGameFramePost``
+Usage examples:\
+`OnWhatever` > `MyGameUI` > `Activate`\
+`OnWhatever` > `MyGameUI` > `Deactivate`
 
-### spawnflags
+### Outputs
+Using the table below, configure the entity keyvalue & output(s) for each event you want to listen for.
 
-- 32 : Freeze Players
-- 256: Jump Deactivate
+| Key | Value | Output | Comment |
+|------------|------------|-----------|------|
+| ``Case01`` | ``PlayerOn`` | ``OnCase01`` | Activated game_ui|
+| ``Case02`` | ``PlayerOff`` | ``OnCase02`` | Deactivated game_ui|
+| ``Case11`` | ``PressedForward`` | ``OnCase11`` | Pressed 'W'|
+| ``Case12`` | ``PressedMoveLeft`` | ``OnCase12`` | Pressed 'A'|
+| ``Case13`` | ``PressedBack`` | ``OnCase13`` | Pressed 'S'|
+| ``Case14`` | ``PressedMoveRight`` | ``OnCase14`` | Pressed 'D'|
+| ``Case15`` | ``PressedAttack`` | ``OnCase15`` | Pressed 'Attack'|
+| ``Case16`` | ``PressedAttack2`` | ``OnCase16`` | Pressed 'Attack2'|
+| ``Case17`` | ``PressedSpeed`` | ``OnCase17`` | Pressed 'Speed'|
+| ``Case18`` | ``PressedDuck`` | ``OnCase18`` | Pressed 'Duck'|
+| ``Case21`` | ``UnpressedForward`` | ``OnCase21`` | Unpressed 'W'|
+| ``Case22`` | ``UnpressedMoveLeft`` | ``OnCase22`` | Unpressed 'A'|
+| ``Case23`` | ``UnpressedBack`` | ``OnCase23`` | Unpressed 'S'|
+| ``Case24`` | ``UnpressedMoveRight`` | ``OnCase24`` | Unpressed 'D'|
+| ``Case25`` | ``UnpressedAttack`` | ``OnCase25`` | Unpressed 'Attack'|
+| ``Case26`` | ``UnpressedAttack2`` | ``OnCase26`` | Unpressed 'Attack2'|
+| ``Case27`` | ``UnpressedSpeed`` | ``OnCase27`` | Unpressed 'Speed'|
+| ``Case28`` | ``UnpressedDuck`` | ``OnCase28`` | Unpressed 'Duck'|
 
-### case branch
+Activator will be the player pawn, caller will be the `logic_case`/`game_ui`.
 
-| Output | Case Name | Comment |
-|------------|-----------|------|
-| ``Case01`` | ``PlayerOn`` |  PlayerOn|
-| ``Case02`` | ``PlayerOff`` | PlayerOff|
-| ``Case11`` | ``PressedForward`` | Pressed 'W'|
-| ``Case12`` | ``PressedMoveLeft`` | Pressed 'A'|
-| ``Case13`` | ``PressedBack`` | Pressed 'S'|
-| ``Case14`` | ``PressedMoveRight`` | Pressed 'D'|
-| ``Case15`` | ``PressedAttack`` | Pressed 'Attack'|
-| ``Case16`` | ``PressedAttack2`` | Pressed 'Attack2'|
-| ``Case17`` | ``PressedSpeed`` | Pressed 'Speed'|
-| ``Case18`` | ``PressedDuck`` | Pressed 'Duck'|
-| ``Case21`` | ``UnpressedForward`` | Unpressed 'W'|
-| ``Case22`` | ``UnpressedMoveLeft`` | Unpressed 'A'|
-| ``Case23`` | ``UnpressedBack`` | Unpressed 'S'|
-| ``Case24`` | ``UnpressedMoveRight`` | Unpressed 'D'|
-| ``Case25`` | ``UnpressedAttack`` | Unpressed 'Attack'|
-| ``Case26`` | ``UnpressedAttack2`` | Unpressed 'Attack2'|
-| ``Case27`` | ``UnpressedSpeed`` | Unpressed 'Speed'|
-| ``Case28`` | ``UnpressedDuck`` | Unpressed 'Duck'|
+### Spawn Flags
+`logic_case` has no spawn flags by default, thus if you want to use custom spawn flags, you will need to add the `spawnflags` key & value yourself.
+
+![cs2_2024-08-26_10-02-13](https://github.com/user-attachments/assets/57920e58-c1d0-4204-8743-78a096e1bf84)
+
+Possible values are:
+- `32`: Freeze Players
+- `256`: Jump Deactivate
+
+To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
 
 ***
