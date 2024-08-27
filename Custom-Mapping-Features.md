@@ -134,7 +134,7 @@ Activator will be the player pawn, caller will be the `logic_case`/`game_ui`.
 
 Possible values are:
 - `32`: Freeze Players
-- `256`: Jump Deactivate
+- `256`: Jump Deactivates
 
 To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
 
