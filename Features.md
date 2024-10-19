@@ -57,16 +57,4 @@
   * Full implementation of the Zombie Escape gamemode
   * Player classes 
   * Weapon config
-* KeyValues custom input for porters, currently supports:
-  * targetname
-  * origin
-  * angles
-  * max_health
-  * movetype
-  * basevelocity
-  * target
-  * filtername
-  * force (phys_thruster only)
-  * EntityTemplate (env_entity_maker only)
-* Dual addon mounting
-  * Allows multiple addons to be mounted and downloaded by clients at once
+* [Custom mapping features](https://github.com/Source2ZE/CS2Fixes/wiki/Custom-Mapping-Features) that bring back stuff lost in the Source 2 transition
