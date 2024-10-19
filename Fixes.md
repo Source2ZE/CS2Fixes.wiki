@@ -6,5 +6,3 @@
   * Blast damage would frequently cause whole server crashes
 * Navmesh lookup lag fix
   * Some maps with built navmeshes would cause tremendous lag
-* Parented env_entity_maker lag compensation fix
-  * Various maps with items would crash due to this
