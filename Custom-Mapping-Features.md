@@ -143,6 +143,16 @@ To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
 ## point_viewcontrol Entity Implementation
 Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 2, to allow for custom player camera control, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_relay` as a proxy. To start, simply put `point_viewcontrol` in the `Entity Scripts`/`vscripts` keyvalue.
 
+### KeyValues
+`point_viewcontrol` also has a couple custom keyvalues, you can add them like so.
+
+![cs2_2024-10-19_01-20-12](https://github.com/user-attachments/assets/7603fba8-84db-4b1f-ab46-f03760e13092)
+
+| Purpose | Key | Value | Comment |
+| ------- |-----| ----- | ------- |
+| Camera Target | `target` | Targetname of entity to follow | **Required**, this entity is what the players camera follows, can be stationary or parented |
+| Field Of View | `health` | Between `16`-`179` | Only used if "Change FOV" spawnflag is enabled |
+
 ### Inputs
 | Input | Comment |
 |-------|---------|
@@ -152,9 +162,7 @@ Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 
 | `DisableCameraAll` | Resets all players camera's back to normal |
 
 ### Spawn Flags
-`logic_relay` has no spawn flags by default, thus if you want to use custom spawn flags, you will need to add the `spawnflags` key & value yourself.
-
-![cs2_2024-10-19_01-01-29](https://github.com/user-attachments/assets/55826b1f-4f34-4245-a147-f93a6681ea3b)
+`logic_relay` has no spawn flags by default, thus if you want to use custom spawn flags, you will need to add the `spawnflags` key & value yourself, refer to the above image.
 
 Possible values are:
 - `32`: Freeze Players (don't use with `game_ui`)
