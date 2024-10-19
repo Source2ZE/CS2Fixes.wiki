@@ -92,7 +92,7 @@ Usage example:\
 ***
 
 ## game_ui Entity Implementation
-The `game_ui` entity does not exist in Source 2, to accommodate its complexity, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_case` as a proxy. To start, simply put `game_ui` in the `Entity Scripts`/`vscripts` keyvalue.
+The `game_ui` entity does not exist in Source 2, to accommodate its complexity, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_case` as a proxy. To start, simply put `game_ui` in the `vscripts` (Entity Scripts) keyvalue.
 
 ### Inputs
 Use the `Activate` input to enable the game_ui for the activator player, and similarly `Deactivate` to disable.
@@ -141,15 +141,16 @@ To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
 ***
 
 ## point_viewcontrol Entity Implementation
-Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 2, to allow for custom player camera control, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_relay` as a proxy. To start, simply put `point_viewcontrol` in the `Entity Scripts`/`vscripts` keyvalue.
+Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 2, to allow for custom player camera control, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_relay` as a proxy.
 
 ### KeyValues
-`point_viewcontrol` also has a couple custom keyvalues, you can add them like so.
+`point_viewcontrol` has a few custom keyvalues, you can add them like so.
 
 ![cs2_2024-10-19_01-20-12](https://github.com/user-attachments/assets/7603fba8-84db-4b1f-ab46-f03760e13092)
 
 | Purpose | Key | Value | Comment |
 | ------- |-----| ----- | ------- |
+| Custom Classname | `vscripts` (Entity Scripts) | `point_viewcontrol` | **Required**, identifies this entity as a point_viewcontrol |
 | Camera Target | `target` | Targetname of entity to follow | **Required**, this entity is what the players camera follows, can be stationary or parented |
 | Field Of View | `health` | Between `16`-`179` | Only used if "Change FOV" spawnflag is enabled |
 
