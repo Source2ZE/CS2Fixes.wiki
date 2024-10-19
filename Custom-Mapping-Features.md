@@ -150,16 +150,16 @@ Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 
 
 | Purpose | Key | Value | Comment |
 | ------- |-----| ----- | ------- |
-| Custom Classname | `vscripts` (Entity Scripts) | `point_viewcontrol` | **Required**, identifies this entity as a point_viewcontrol |
+| Custom Classname | `vscripts` (Entity Scripts) | `point_viewcontrol` | **Required**, identifies this entity as a `point_viewcontrol` |
 | Camera Target | `target` | Targetname of entity to follow | **Required**, this entity is what the players camera follows, can be stationary or parented |
 | Field Of View | `health` | Between `16`-`179` | Only used if "Change FOV" spawnflag is enabled |
 
 ### Inputs
 | Input | Comment |
 |-------|---------|
-| `EnableCamera` | Changes activator's camera to this point_viewcontrol |
+| `EnableCamera` | Changes activator's camera to this `point_viewcontrol` |
 | `DisableCamera` | Resets activator's camera back to normal |
-| `EnableCameraAll` | Changes all players camera's to this point_viewcontrol |
+| `EnableCameraAll` | Changes all players camera's to this `point_viewcontrol` |
 | `DisableCameraAll` | Resets all players camera's back to normal |
 
 ### Spawn Flags
