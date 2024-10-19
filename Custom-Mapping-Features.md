@@ -144,7 +144,7 @@ To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
 Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 2, to allow for custom player camera control, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_relay` as a proxy.
 
 ### KeyValues
-`point_viewcontrol` has a few custom keyvalues, `vscripts` (Entity Scripts) will already be present, but the rest you should add them like so.
+`point_viewcontrol` has a few custom keyvalues, `vscripts` (Entity Scripts) will already be present, but the rest you should add like so.
 
 ![cs2_2024-10-19_01-20-12](https://github.com/user-attachments/assets/7603fba8-84db-4b1f-ab46-f03760e13092)
 
