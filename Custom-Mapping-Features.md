@@ -154,7 +154,7 @@ Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 
 ### Spawn Flags
 `logic_relay` has no spawn flags by default, thus if you want to use custom spawn flags, you will need to add the `spawnflags` key & value yourself.
 
-![cs2_2024-08-26_10-02-13](https://github.com/user-attachments/assets/57920e58-c1d0-4204-8743-78a096e1bf84)
+![cs2_2024-10-19_01-01-29](https://github.com/user-attachments/assets/55826b1f-4f34-4245-a147-f93a6681ea3b)
 
 Possible values are:
 - `32`: Freeze Players
