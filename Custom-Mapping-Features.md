@@ -157,7 +157,7 @@ Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 
 ![cs2_2024-10-19_01-01-29](https://github.com/user-attachments/assets/55826b1f-4f34-4245-a147-f93a6681ea3b)
 
 Possible values are:
-- `32`: Freeze Players
+- `32`: Freeze Players (don't use with `game_ui`)
 - `64`: Change FOV
 - `128`: Disarm Players
 
