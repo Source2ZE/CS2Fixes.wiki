@@ -26,25 +26,25 @@ The `KeyValue` input is intended as a replacement for Source 1's `AddOutput` key
 Usage example:\
 `OnWhatever` > `MyEntity` > `KeyValue` > `origin 5294 -1743 389`
 
-| Name             | Applies To         | Description |
-| ---------------- | ------------------ | ----------- |
-| `targetname`     | All Entities       | Name of an entity
-| `origin`         | All Entities       | Origin coordinates of an entity
-| `angles`         | All Entities       | Angle coordinates of an entity
-| `max_health`     | All Entities       | Max health of an entity
-| `health`         | All Entities       | Health of an entity
-| `movetype`       | All Entities       | Move type of an entity
-| `basevelocity`   | All Entities       | Base velocity of an entity
-| `absvelocity`    | All Entities       | Absolute velocity of an entity
-| `target`         | All Entities       | Target of an entity
-| `gravity`        | All Entities       | Scale entity gravity
-| `timescale`      | All Entities       | Changes simulation timescale of some entities like `func_movelinear`
-| `friction`       | All Entities       | Scale entity friction
-| `speed`          | Players            | Scales player movement timescale using the same method as `player_speedmod`, but clients will not predict
-| `runspeed`       | Players            | Scales player running speed on the ground, clients will predict but if set <1 it will slowly revert back to 1
-| `filtername`     | `filter_` Entities | Filter name of a filter entity
-| `EntityTemplate` | `env_entity_maker` | Template of an entity maker, "Point_template To Spawn" in Hammer
-| `force`          | `phys_thruster`    | Force of a thruster
+| Name | Applies To | Description |
+| ---- | ---------- | ----------- |
+| `targetname` | All Entities | Name of an entity |
+| `origin` | All Entities | Origin coordinates of an entity |
+| `angles` | All Entities | Angle coordinates of an entity |
+| `max_health` | All Entities | Max health of an entity |
+| `health` | All Entities | Health of an entity |
+| `movetype` | All Entities | Move type of an entity |
+| `basevelocity` | All Entities | Base velocity of an entity |
+| `absvelocity` | All Entities | Absolute velocity of an entity |
+| `target` | All Entities | Target of an entity |
+| `gravity` | All Entities | Scale entity gravity |
+| `timescale` | All Entities | Changes simulation timescale of some entities like `func_movelinear` |
+| `friction` | All Entities | Scale entity friction |
+| `speed` | Players | Scales player movement timescale using the same method as `player_speedmod`, but clients will not predict |
+| `runspeed` | Players | Scales player running speed on the ground, clients will predict but if set <1 it will slowly revert back to 1 |
+| `filtername` | `filter_` Entities | Filter name of a filter entity |
+| `EntityTemplate` | `env_entity_maker` | Template of an entity maker, "Point_template To Spawn" in Hammer |
+| `force` | `phys_thruster` | Force of a thruster |
 
 Need another keyvalue from CS:GO? [Request it](https://github.com/Source2ZE/CS2Fixes/issues/new)! Each keyvalue needs manual (but usually simple) implementation, so we are only supporting things as needed.
 
@@ -105,25 +105,25 @@ Usage examples:\
 Using the table below, configure the entity keyvalue & output(s) for each event you want to listen for.
 
 | Key | Value | Output | Comment |
-|------------|------------|-----------|------|
-| ``Case01`` | ``PlayerOn`` | ``OnCase01`` | Activated game_ui|
-| ``Case02`` | ``PlayerOff`` | ``OnCase02`` | Deactivated game_ui|
-| ``Case11`` | ``PressedForward`` | ``OnCase11`` | Pressed 'W'|
-| ``Case12`` | ``PressedMoveLeft`` | ``OnCase12`` | Pressed 'A'|
-| ``Case13`` | ``PressedBack`` | ``OnCase13`` | Pressed 'S'|
-| ``Case14`` | ``PressedMoveRight`` | ``OnCase14`` | Pressed 'D'|
-| ``Case15`` | ``PressedAttack`` | ``OnCase15`` | Pressed 'Attack'|
-| ``Case16`` | ``PressedAttack2`` | ``OnCase16`` | Pressed 'Attack2'|
-| ``Case17`` | ``PressedSpeed`` | ``OnCase17`` | Pressed 'Speed'|
-| ``Case18`` | ``PressedDuck`` | ``OnCase18`` | Pressed 'Duck'|
-| ``Case21`` | ``UnpressedForward`` | ``OnCase21`` | Unpressed 'W'|
-| ``Case22`` | ``UnpressedMoveLeft`` | ``OnCase22`` | Unpressed 'A'|
-| ``Case23`` | ``UnpressedBack`` | ``OnCase23`` | Unpressed 'S'|
-| ``Case24`` | ``UnpressedMoveRight`` | ``OnCase24`` | Unpressed 'D'|
-| ``Case25`` | ``UnpressedAttack`` | ``OnCase25`` | Unpressed 'Attack'|
-| ``Case26`` | ``UnpressedAttack2`` | ``OnCase26`` | Unpressed 'Attack2'|
-| ``Case27`` | ``UnpressedSpeed`` | ``OnCase27`` | Unpressed 'Speed'|
-| ``Case28`` | ``UnpressedDuck`` | ``OnCase28`` | Unpressed 'Duck'|
+|-----|-------|--------|---------|
+| `Case01` | `PlayerOn` | `OnCase01` | Activated game_ui|
+| `Case02` | `PlayerOff` | `OnCase02` | Deactivated game_ui|
+| `Case11` | `PressedForward` | `OnCase11` | Pressed 'W'|
+| `Case12` | `PressedMoveLeft` | `OnCase12` | Pressed 'A'|
+| `Case13` | `PressedBack` | `OnCase13` | Pressed 'S'|
+| `Case14` | `PressedMoveRight` | `OnCase14` | Pressed 'D'|
+| `Case15` | `PressedAttack` | `OnCase15` | Pressed 'Attack'|
+| `Case16` | `PressedAttack2` | `OnCase16` | Pressed 'Attack2'|
+| `Case17` | `PressedSpeed` | `OnCase17` | Pressed 'Speed'|
+| `Case18` | `PressedDuck` | `OnCase18` | Pressed 'Duck'|
+| `Case21` | `UnpressedForward` | `OnCase21` | Unpressed 'W'|
+| `Case22` | `UnpressedMoveLeft` | `OnCase22` | Unpressed 'A'|
+| `Case23` | `UnpressedBack` | `OnCase23` | Unpressed 'S'|
+| `Case24` | `UnpressedMoveRight` | `OnCase24` | Unpressed 'D'|
+| `Case25` | `UnpressedAttack` | `OnCase25` | Unpressed 'Attack'|
+| `Case26` | `UnpressedAttack2` | `OnCase26` | Unpressed 'Attack2'|
+| `Case27` | `UnpressedSpeed` | `OnCase27` | Unpressed 'Speed'|
+| `Case28` | `UnpressedDuck` | `OnCase28` | Unpressed 'Duck'|
 
 Activator will be the player pawn, caller will be the `logic_case`/`game_ui`.
 
@@ -137,5 +137,30 @@ Possible values are:
 - `256`: Jump Deactivates
 
 To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
+
+***
+
+## point_viewcontrol Entity Implementation
+Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 2, to allow for custom player camera control, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_relay` as a proxy. To start, simply put `point_viewcontrol` in the `Entity Scripts`/`vscripts` keyvalue.
+
+### Inputs
+| Input | Comment |
+|-------|---------|
+| `EnableCamera` | Changes activator's camera to this point_viewcontrol |
+| `DisableCamera` | Resets activator's camera back to normal |
+| `EnableCameraAll` | Changes all players camera's to this point_viewcontrol |
+| `DisableCameraAll` | Resets all players camera's back to normal |
+
+### Spawn Flags
+`logic_relay` has no spawn flags by default, thus if you want to use custom spawn flags, you will need to add the `spawnflags` key & value yourself.
+
+![cs2_2024-08-26_10-02-13](https://github.com/user-attachments/assets/57920e58-c1d0-4204-8743-78a096e1bf84)
+
+Possible values are:
+- `32`: Freeze Players
+- `64`: Change FOV
+- `128`: Disarm Players
+
+To select multiple flags, simply add the values together, e.g. 64 + 128 = `192`.
 
 ***
