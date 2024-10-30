@@ -76,6 +76,14 @@ Usage example, setting a hudhint message to "My updated message":\
 
 ***
 
+## SetModel Input
+The `SetModel` input is intended as a replacement for the `SetModel()` CS:GO VScript function, it changes the model of an existing entity. Be aware that the model **must** be precached first! On the mapping side, this is often done by creating a dummy `prop_dynamic` using the model outside of map bounds.
+
+Usage example, setting a players model to S2ZE's "Isaac Clarke":\
+`OnWhatever` > `!activator` > `SetModel` > `characters/models/s2ze/isaac_clarke/isaac_clarke_nohitbox.vmdl`
+
+***
+
 ## game_player_equip Entity Fixes
 
 ### Strip Fix
