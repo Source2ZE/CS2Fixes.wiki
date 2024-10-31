@@ -107,7 +107,7 @@ When enabled, all players will have their SteamID64 added to their entity as an 
 
 ![image](https://github.com/user-attachments/assets/1b8ad572-8d6b-47ea-923f-99a685228f97)
 
-You can then use this filter entity as normal, whether by adding it to "Filter Name" on a trigger, or inputting `TestActivator` and listening for corresponding `OnPass`/`OnFail` outputs.
+You can then use this filter entity as normal, whether by adding it to "Filter Name" on a trigger, or using the `TestActivator` input and listening for corresponding `OnPass`/`OnFail` outputs.
 
 ***
 
