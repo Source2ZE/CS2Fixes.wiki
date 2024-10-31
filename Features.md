@@ -8,7 +8,6 @@
   * Coloring messages
   * Chat timer
 * Movement unlocker
-* Lua VScript unlocker
 * Preventing console logs
 * Buying weapons through chat
   * Limit weapon buy count
