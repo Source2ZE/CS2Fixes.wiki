@@ -99,6 +99,18 @@ Usage example:\
 
 ***
 
+## Steam ID Filtering
+
+*Note: This feature is not always guaranteed to be available, servers have control for safety reasons*
+
+When enabled, all players will have their SteamID64 added to their pawn entity as an attribute. To filter for this, start by creating a `filter_activator_attribute_int` entity, and put the ID you want to match into "Attribute Name".
+
+![image](https://github.com/user-attachments/assets/1b8ad572-8d6b-47ea-923f-99a685228f97)
+
+You can then use this filter entity as normal, whether by adding it to "Filter Name" on a trigger, or inputting `TestActivator` and listening for corresponding `OnPass`/`OnFail` outputs.
+
+***
+
 ## game_ui Entity Implementation
 The `game_ui` entity does not exist in Source 2, to accommodate its complexity, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_case` as a proxy. To start, simply put `game_ui` in the `vscripts` (Entity Scripts) keyvalue.
 
