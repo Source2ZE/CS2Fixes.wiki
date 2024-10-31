@@ -103,7 +103,7 @@ Usage example:\
 
 *Note: This feature is not always guaranteed to be available, servers have control for safety reasons*
 
-When enabled, all players will have their SteamID64 added to their pawn entity as an attribute. To filter for this, start by creating a `filter_activator_attribute_int` entity, and put the ID you want to match into "Attribute Name".
+When enabled, all players will have their SteamID64 added to their entity as an attribute. To filter for this, start by creating a `filter_activator_attribute_int` entity, and put the ID you want to match into "Attribute Name".
 
 ![image](https://github.com/user-attachments/assets/1b8ad572-8d6b-47ea-923f-99a685228f97)
 
