@@ -100,7 +100,7 @@ Usage example:\
 ### Weapon Type Strip Custom Flag
 The "Only Strip Same Weapon Type" flag from CS:GO was removed in CS2, but we have reimplemented it. When used, weapons will only be stripped from the player if they match the weapon slot of a weapon defined in the `game_player_equip`.
 
-Due to `game_player_equip` already having other spawnflags defined in FGD, and how S2 Hammer works, this new flag must be added to `game/core/base.fgd` to be usable. Search for `game_player_equip` in this file and edit the spawnflags definition as so:
+Due to `game_player_equip` already having other spawnflags defined in FGD, and how S2 Hammer works, this new flag must be added to `game/core/base.fgd` to be usable. Search for `game_player_equip` in this file and edit its spawnflags definition as so:
 ```
 spawnflags(flags) =
 [
