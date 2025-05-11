@@ -45,6 +45,10 @@ Usage example:\
 | `filtername` | `filter_` Entities | Filter name of a filter entity |
 | `EntityTemplate` | `env_entity_maker` | Template of an entity maker, "Point_template To Spawn" in Hammer |
 | `force` | `phys_thruster` | Force of a thruster |
+| `damage` | `point_hurt` | Damage value of the hurt |
+| `damagetype` | `point_hurt` | Damage type of the hurt |
+| `damageradius` | `point_hurt` | Damage radius of the hurt |
+| `Case01-32` | `logic_case` | Case value to test against, between 01-32, e.g. "Case03" |
 
 Need another keyvalue from CS:GO? [Request it](https://github.com/Source2ZE/CS2Fixes/issues/new)! Each keyvalue needs manual (but usually simple) implementation, so we are only supporting things as needed.
 
