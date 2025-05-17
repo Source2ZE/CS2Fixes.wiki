@@ -115,7 +115,7 @@ The following groups are supported:<br/>
 ``@randomct``, ``@randomspec``, ``@dead``,
 ``@alive``, ``@aim``
 
-Example: ``!slap @me``, ``!slay @!me``, ``c_kick @all``
+Example: ``!slap @me``, ``!slay @!me``, ``c_kick "@all"``
 
 ### <ins>Steam64 ID</ins>
 Prefix: ``$``
