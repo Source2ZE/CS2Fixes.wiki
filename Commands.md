@@ -102,30 +102,32 @@ Admin Flags can be given to players through ``addons/cs2fixes/configs/admins.cfg
 |``zclass``|``<teamname/class name/number>``||Find and select your Z:R classes|
 |``ztele``|||Teleport to spawn|
 
-## Group Targetting
-Prefixing a name parameter with ``@`` allows for group targetting. Prefixing a name parameter with ``@!`` allows for inverted targetting.
+## Special Targeting
 
-The following groups are supported:
+### Groups
+Prefixing a name parameter with ``@`` allows for group targeting. Prefixing a name parameter with ``@!`` allows for inverted targeting.
+
+The following groups are supported:<br/>
 ``@me``, ``@all``, ``@t``, ``@ct``,
 ``@spec``, ``@random``, ``@randomt``,
 ``@randomct``, ``@randomspec``, ``@dead``,
 ``@alive``, ``@aim``
 
-  Example: ``!slap @me``, ``!slay @!me``, ``c_kick @all``
+Example: ``!slap @me``, ``!slay @!me``, ``c_kick @all``
 
-## Steam64 ID Targetting
-Prefixing a name parameter with ``$`` allows for Steam64 ID targetting.
+### Steam64 ID
+Prefixing a name parameter with ``$`` allows for Steam64 ID targeting.
 
   Example: ``!slay $76561198041538434``, ``c_slap "$76561198106955421"``
 
-## Exact Name Targetting
-Prefixing a name parameter with ``&`` allows for exact name targetting (case sensitive).
+### Exact Name
+Prefixing a name parameter with ``&`` allows for exact name targeting (case sensitive).
 
   Example: ``!mute &Vauff``, ``c_slay "&Multi Word Name"``
 
-## User ID Targetting
-Prefixing a name parameter with ``#`` allows for UserID targetting.
+### User ID Target ting
+Prefixing a name parameter with ``#`` allows for UserID targeting.
 
-Userids can be found through multiple methods, including using the ``info`` command targetting a group of players (ie. ``c_info @all``)
+UserIDs can be found through multiple methods, including using the ``info`` command targeting a group of players (ie. ``c_info @all``)
 
   Example: ``!mute #1234``, ``c_slay "#1267"``
