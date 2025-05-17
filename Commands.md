@@ -103,9 +103,11 @@ Admin Flags can be given to players through ``addons/cs2fixes/configs/admins.cfg
 |``ztele``|||Teleport to spawn|
 
 ## Special Targeting
+Prefixing a name parameter with certain characters changes how the targeting for commands works.
 
-### Groups
-Prefixing a name parameter with ``@`` allows for group targeting. Prefixing a name parameter with ``@!`` allows for inverted targeting.
+### <ins>Groups</ins>
+Prefix: ``@``<br/>
+Inverted Prefix: ``@!`` (targets everyone outside of the group)
 
 The following groups are supported:<br/>
 ``@me``, ``@all``, ``@t``, ``@ct``,
@@ -115,18 +117,18 @@ The following groups are supported:<br/>
 
 Example: ``!slap @me``, ``!slay @!me``, ``c_kick @all``
 
-### Steam64 ID
-Prefixing a name parameter with ``$`` allows for Steam64 ID targeting.
+### <ins>Steam64 ID</ins>
+Prefix: ``$``
 
-  Example: ``!slay $76561198041538434``, ``c_slap "$76561198106955421"``
+Example: ``!slay $76561198041538434``, ``c_slap "$76561198106955421"``
 
-### Exact Name
-Prefixing a name parameter with ``&`` allows for exact name targeting (case sensitive).
+### <ins>Exact Name</ins>
+Prefix: ``&``
 
-  Example: ``!mute &Vauff``, ``c_slay "&Multi Word Name"``
+Example: ``!mute &Vauff``, ``c_slay "&Multi Word Name"``
 
-### User ID Target ting
-Prefixing a name parameter with ``#`` allows for UserID targeting.
+### <ins>User ID</ins>
+Prefix: ``#``
 
 UserIDs can be found through multiple methods, including using the ``info`` command targeting a group of players (ie. ``c_info @all``)
 
