@@ -110,10 +110,7 @@ Prefix: ``@``<br/>
 Inverted Prefix: ``@!`` (targets everyone outside of the group)
 
 The following groups are supported:<br/>
-``@me``, ``@all``, ``@t``, ``@ct``,
-``@spec``, ``@random``, ``@randomt``,
-``@randomct``, ``@randomspec``, ``@dead``,
-``@alive``, ``@aim``
+``@me``, ``@all``, ``@t``, ``@ct``, ``@spec``, ``@random``, ``@randomt``, ``@randomct``, ``@randomspec``, ``@dead``, ``@alive``, ``@aim``, ``@bot``, ``@human``
 
 Example: ``!slap @me``, ``!slay @!me``, ``c_kick "@all"``
 
