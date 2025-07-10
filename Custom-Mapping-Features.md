@@ -42,7 +42,7 @@ Usage example:\
 | `friction` | All Entities | Scale entity friction |
 | `speed` | Players | Scales player movement timescale using the same method as `player_speedmod`, but clients will not predict |
 | `runspeed` | Players | Scales player running speed on the ground, clients will predict but if set <1 it will slowly revert back to 1 |
-| `filtername` | `filter_` Entities | Filter name of a filter entity |
+| `filtername` | `trigger_` Entities | Filter name used by a trigger |
 | `EntityTemplate` | `env_entity_maker` | Template of an entity maker, "Point_template To Spawn" in Hammer |
 | `force` | `phys_thruster` | Force of a thruster |
 | `damage` | `point_hurt` | Damage value of the hurt |
