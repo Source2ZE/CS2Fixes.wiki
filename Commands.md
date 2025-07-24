@@ -35,6 +35,7 @@ Admin Flags can be given to players through ``addons/cs2fixes/configs/admins.cfg
 |``gag``|``<name> <minutes>``|``ADMFLAG_CHAT``|Gag a player|
 |``getpos``|||Get your position and angles|
 |``getpref``|``<pref>``|``ADMFLAG_ROOT``|Get a preference key for the player.|
+|``give``|``<name> <weapon>``|``ADMFLAG_CHEATS``|Give a weapon/item to a player|
 |``glow``|``[name] [color]``|``ADMFLAG_GENERIC``, ``LEADER``|Toggle glow highlight on a player|
 |``glows``|||List all active player glows|
 |``goto``|``<name>``|``ADMFLAG_SLAY``|Teleport to a player|
@@ -80,13 +81,13 @@ Admin Flags can be given to players through ``addons/cs2fixes/configs/admins.cfg
 |``setnextmap``|``[name/workshop id]``|``ADMFLAG_CHANGEMAP``|Force next map (empty to clear forced next map)|
 |``setpos``|``<x> <y> <z>``|``ADMFLAG_CHEATS``|Set your origin|
 |``setpref``|``<pref> <value>``|``ADMFLAG_ROOT``|Set a preference key for the player.|
-|``setteam``|``<name> <team (0-3)>``|``ADMFLAG_SLAY``|Set a player's team|
 |``showteam``|``<name>``||Get a player's current team|
 |``slap``|``<name> [damage]``|``ADMFLAG_SLAY``|Slap a player|
 |``slay``|``<name>``|``ADMFLAG_SLAY``|Slay a player|
 |``spec``|``[name]``||Spectate another player or join spectators|
 |``status``|``[name]``||Checks a player's active punishments. Non-admins may only check their own punishments|
 |``stopsound``|||Toggle weapon sounds|
+|``strip``|``<name>``|``ADMFLAG_CHEATS``|Strip all the weapons/items of a player|
 |``timeleft``|||Display time left to end of current map|
 |``toggledecals``|||Toggle world decals, if you're into having 10 fps in ZE|
 |``tracer``|``[name] [color]``|``ADMFLAG_GENERIC``, ``LEADER``|Toggle projectile tracers on a player|
