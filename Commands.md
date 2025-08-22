@@ -14,6 +14,7 @@ Admin Flags can be given to players through ``addons/cs2fixes/configs/admins.cfg
 |``bw``||``ADMFLAG_GENERIC``|Toggle button watch display|
 |``cancelvote``||``ADMFLAG_CHANGEMAP``|Cancels the ongoing vote.|
 |``cs2f_fullupdate``||``FCVAR_LINKED_CONCOMMAND``, ``FCVAR_SPONLY``|Force a full update for all clients|
+|``debugclientlist``||``ADMFLAG_ROOT``|Debug client list|
 |``defend``|``[name/duration] [duration]``|``ADMFLAG_GENERIC``, ``LEADER``|Place a defend marker on the target player|
 |``disablepings``|``<name>``|``ADMFLAG_GENERIC``, ``LEADER``|Disable non-leaders pings|
 |``disablertv``||``ADMFLAG_CHANGEMAP``|Disable the ability for players to vote to end current map sooner|
