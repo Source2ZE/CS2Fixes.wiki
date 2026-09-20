@@ -182,6 +182,9 @@ To select multiple flags, simply add the values together, e.g. 32 + 256 = `288`.
 ***
 
 ## point_viewcontrol Entity Implementation
+> [!WARNING]
+> While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of cs_script [CustomPlayerCamera](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#customplayercamera)
+
 Neither `point_viewcontrol` nor `point_viewcontrol_multiplayer` exist in Source 2, to allow for custom player camera control, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_relay` as a proxy.
 
 ### KeyValues
