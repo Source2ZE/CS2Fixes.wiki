@@ -65,6 +65,9 @@ Usage example, igniting a player for 10 seconds:\
 ***
 
 ## AddScore Input
+> [!WARNING]
+> While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of the [cs_script controller AddScore function](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#csplayercontroller)
+
 The `AddScore` input is intended as a replacement for Source 1's `game_score` entity, it adds a certain amount of score to a players stats in the scoreboard. The parameter value will be added on to whatever score the player already has.
 
 Usage example, adding 100 score to a player:\
