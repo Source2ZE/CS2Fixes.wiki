@@ -148,7 +148,7 @@ You can then use this filter entity as normal, whether by adding it to "Filter N
 > [!WARNING]
 > While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of [cs_script pawn InputPressed functions](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#csplayerpawn)
 
-The `game_ui` entity does not exist in Source 2, to accommodate its complexity, we've reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, we use `logic_case` as a proxy. To start, simply put `game_ui` in the `vscripts` (Entity Scripts) keyvalue.
+The `game_ui` entity does not exist in Source 2, to accommodate its complexity, we reimplemented it as a "custom entity". For ease of Hammer/compiler integration without messing around with FGD, `logic_case` is used as a proxy. To start, simply put `game_ui` in the `vscripts` (Entity Scripts) keyvalue.
 
 ### Inputs
 Use the `Activate` input to enable the game_ui for the activator player, and similarly `Deactivate` to disable.
