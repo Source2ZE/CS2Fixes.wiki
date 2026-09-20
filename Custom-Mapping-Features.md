@@ -91,17 +91,23 @@ Usage example, changing a players model to S2ZE's "Isaac Clarke":\
 ## game_player_equip Entity Fixes
 
 ### Strip Fix
-In default CS2, using the `Use Only` & `Strip First` spawn flags together won't strip weapons from players like it did on CS:GO. This behaviour is fixed with CS2Fixes.
+In CS2, using the `Use Only` & `Strip First` spawn flags together doesn't strip weapons from players like it should. This behaviour is fixed with CS2Fixes.
 
 Make sure to include ***all*** weapons a player should have when enabling the strip flag (e.g. knife, kevlar for humans).
 
 ### TriggerForActivatedPlayer parameter fix
-The `TriggerForActivatedPlayer` input is supposed to support passing a weapon classname as the parameter, which will override the weapons already defined in the entity. This behaviour is fixed with CS2Fixes.
+> [!WARNING]
+> While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of [cs_script pawn Weapon functions](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#csplayerpawn)
+
+The `TriggerForActivatedPlayer` input used to support passing a weapon classname as the parameter on CS:GO, which would override the weapons already defined in the entity. This feature is reimplemented in CS2Fixes.
 
 Usage example:\
 `OnWhatever` > `MyPlayerEquip` > `TriggerForActivatedPlayer` > `weapon_ak47`
 
 ### Weapon Type Strip Custom Flag
+> [!WARNING]
+> While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of [cs_script pawn Weapon functions](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#csplayerpawn)
+
 The "Only Strip Same Weapon Type" flag from CS:GO was removed in CS2, but we have reimplemented it. When used, weapons will only be stripped from the player if they match the weapon slot of a weapon defined in the `game_player_equip`.
 
 Due to `game_player_equip` already having other spawnflags defined in FGD, and how S2 Hammer works, this new flag must be added to `game/core/base.fgd` to be usable. Search for `game_player_equip` in this file and edit its spawnflags definition as so:
