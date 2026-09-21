@@ -84,7 +84,10 @@ Usage example, setting a hudhint message to "My updated message":\
 ***
 
 ## SetModel Input
-The `SetModel` input is intended as a replacement for the `SetModel()` CS:GO VScript function, it changes the model of an existing entity. Be aware that the model **must** be precached first! On the mapping side, this is often done by creating a dummy `prop_dynamic` using the model outside of map bounds.
+> [!WARNING]
+> While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of the [cs_script BaseModelEntity SetModel function](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#basemodelentity)
+
+CS2's default `SetModel` input does not work, so we reimplemented it. It's intended as a replacement for the `SetModel()` CS:GO VScript function, it changes the model of an existing entity. Be aware that the model **must** be precached first! On the mapping side, this is often done by creating a dummy `prop_dynamic` using the model outside of map bounds.
 
 Usage example, changing a players model to S2ZE's "Isaac Clarke":\
 `OnWhatever` > `!activator` > `SetModel` > `characters/models/s2ze/isaac_clarke/isaac_clarke_nohitbox.vmdl`
@@ -111,7 +114,7 @@ Usage example:\
 > [!WARNING]
 > While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of [cs_script pawn Weapon functions](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#csplayerpawn)
 
-The "Only Strip Same Weapon Type" flag from CS:GO was removed in CS2, but we have reimplemented it. When used, weapons will only be stripped from the player if they match the weapon slot of a weapon defined in the `game_player_equip`.
+The "Only Strip Same Weapon Type" flag from CS:GO was removed in CS2, but we reimplemented it. When used, weapons will only be stripped from the player if they match the weapon slot of a weapon defined in the `game_player_equip`.
 
 Due to `game_player_equip` already having other spawnflags defined in FGD, and how S2 Hammer works, this new flag must be added to `game/core/base.fgd` to be usable. Search for `game_player_equip` in this file and edit its spawnflags definition as so:
 ```
