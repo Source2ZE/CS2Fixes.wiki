@@ -87,7 +87,10 @@ Usage example, setting a hudhint message to "My updated message":\
 > [!WARNING]
 > While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of the [cs_script BaseModelEntity SetModel function](https://www.source2.wiki/Scripting/Counter-Strike%202/cs_script/functionList?game=cs2#basemodelentity)
 
-CS2's default `SetModel` input does not work, so we reimplemented it. It's intended as a replacement for the `SetModel()` CS:GO VScript function, it changes the model of an existing entity. Be aware that the model **must** be precached first! On the mapping side, this is often done by creating a dummy `prop_dynamic` using the model outside of map bounds.
+> [!IMPORTANT]
+> Be aware that the model **must** be precached first! On the mapping side, this is often done by creating a dummy `prop_dynamic` using the model outside of map bounds
+
+CS2's default `SetModel` input does not work, so we reimplemented it. It's intended as a replacement for the `SetModel()` CS:GO VScript function, it changes the model of an existing entity.
 
 Usage example, changing a players model to S2ZE's "Isaac Clarke":\
 `OnWhatever` > `!activator` > `SetModel` > `characters/models/s2ze/isaac_clarke/isaac_clarke_nohitbox.vmdl`
