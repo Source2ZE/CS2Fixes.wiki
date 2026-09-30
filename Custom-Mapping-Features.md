@@ -135,18 +135,31 @@ In this example, only knife/pistol would be stripped to make way for the new wea
 
 ***
 
-## Steam ID Filtering
-> [!WARNING]
-> While this feature will remain supported for backwards compatibility, we consider it deprecated in favour of cs_script `ConnectOutput()` listening for OnEventFired on a player_connect logic_eventlistener
+## Steam ID Access
 
 > [!IMPORTANT]
-> This feature is not always guaranteed to be available, servers have control for safety reasons
+> This feature is not always guaranteed to be available, servers have control for safety reasons, use `cs2f_map_steamids_enable 1` to enable it in your test environments
 
+### Entity IO Filtering
 When enabled, all players will have their SteamID64 added to their entity as an attribute. To filter for this, start by creating a `filter_activator_attribute_int` entity, and put the ID you want to match into "Attribute Name".
 
 ![image](https://github.com/user-attachments/assets/1b8ad572-8d6b-47ea-923f-99a685228f97)
 
 You can then use this filter entity as normal, whether by adding it to "Filter Name" on a trigger, or using the `TestActivator` input and listening for corresponding `OnPass`/`OnFail` outputs.
+
+### Script Listener
+To better facilitate dynamic steam ID access in cs_script, we also make player steam ID's available via a secondary `player_connect` event that fires on player authentication. This doesn't replace the original `player_connect` event, as player auth can fire early or very late, so make sure your implementation accounts for these details.
+
+Here's an example script, utilizing a `logic_eventlistener` named `player_connect_listener` with its "Event Name" field set to `player_connect`:
+```js
+Instance.OnActivate(() => {
+	const listener = Instance.FindEntityByName("player_connect_listener");
+
+	Instance.ConnectOutput(listener, "OnEventFired", ({ value }) => {
+		Instance.Msg(`Event payload: ${value}`);
+	});
+});
+```
 
 ***
 
