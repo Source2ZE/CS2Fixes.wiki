@@ -156,7 +156,8 @@ Instance.OnActivate(() => {
 	const listener = Instance.FindEntityByName("player_connect_listener");
 
 	Instance.ConnectOutput(listener, "OnEventFired", ({ value }) => {
-		Instance.Msg(`Event payload: ${value}`);
+		const json = JSON.parse(value);
+		Instance.Msg(`Player ${json.name}'s Steam ID is ${json.steam_id}`);
 	});
 });
 ```
