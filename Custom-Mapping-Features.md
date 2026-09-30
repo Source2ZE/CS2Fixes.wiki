@@ -138,7 +138,7 @@ In this example, only knife/pistol would be stripped to make way for the new wea
 ## Steam ID Access
 
 > [!IMPORTANT]
-> This feature is not always guaranteed to be available, servers have control for safety reasons, use `cs2f_map_steamids_enable 1` to enable it in test environments
+> This feature is not always guaranteed to be available, servers have control for safety reasons, set `cs2f_map_steamids_enable 1` to enable it in test environments
 
 ### Entity IO Filtering
 When enabled, all players will have their SteamID64 added to their entity as an attribute. To filter for this, start by creating a `filter_activator_attribute_int` entity, and put the ID you want to match into "Attribute Name".
