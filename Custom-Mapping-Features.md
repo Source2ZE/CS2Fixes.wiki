@@ -148,7 +148,7 @@ When enabled, all players will have their SteamID64 added to their entity as an 
 You can then use this filter entity as normal, whether by adding it to "Filter Name" on a trigger, or using the `TestActivator` input and listening for corresponding `OnPass`/`OnFail` outputs.
 
 ### Script Listener
-To better facilitate dynamic steam ID access in cs_script, we also make player steam ID's available via a secondary `player_connect` event that fires on player authentication when enabled. This doesn't replace the original `player_connect` event, as player auth can fire early or very late, so make sure your implementation accounts for these details.
+To better facilitate dynamic steam ID access in cs_script, we also make player steam ID's available via a secondary `player_connect` event that fires on player authentication when enabled. This doesn't replace the original `player_connect` event with no steam ID, as player auth can fire early or very late, so make sure your implementation accounts for these details.
 
 Here's an example script, utilizing a `logic_eventlistener` named `player_connect_listener` with its "Event Name" field set to `player_connect`:
 ```js
