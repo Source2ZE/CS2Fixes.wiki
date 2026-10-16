@@ -157,7 +157,9 @@ Instance.OnActivate(() => {
 
 	Instance.ConnectOutput(listener, "OnEventFired", ({ value }) => {
 		const json = JSON.parse(value);
-		Instance.Msg(`Player ${json.name}'s Steam ID is ${json.steam_id}`);
+
+		if (json.steam_id)
+			Instance.Msg(`Player ${json.name}'s Steam ID is ${json.steam_id}`);
 	});
 });
 ```
